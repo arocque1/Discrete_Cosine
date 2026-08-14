@@ -1,0 +1,168 @@
+#######################Shared Kernel#######################
+
+Block size: 64x64
+Computing for beach_640x480...
+
+Setting up the problem...0.006361 s
+Allocating device variables...0.170841 s
+Copying data from host to device...0.000120 s
+Launching shared kernel...0.000005 s
+Copying data from device to host...0.000646 s
+Verifying results...[0, 0]: Serial: -260.500000  |  GPU: 0.000000
+Error: -260.500000
+TEST FAILED
+
+#######################Shared Kernel#######################
+
+Block size: 64x64
+Computing for desert_640x427...
+
+Setting up the problem...0.006157 s
+Allocating device variables...0.143496 s
+Copying data from host to device...0.000116 s
+Launching shared kernel...0.000004 s
+Copying data from device to host...0.000570 s
+Verifying results...[0, 0]: Serial: 364.250000  |  GPU: 0.000000
+Error: 364.250000
+TEST FAILED
+
+#######################Shared Kernel#######################
+
+Block size: 64x64
+Computing for desert_1920x1280...
+
+Setting up the problem...0.017014 s
+Allocating device variables...0.143453 s
+Copying data from host to device...0.000510 s
+Launching shared kernel...0.000004 s
+Copying data from device to host...0.001665 s
+Verifying results...[0, 0]: Serial: 329.875000  |  GPU: 0.000000
+Error: 329.875000
+TEST FAILED
+
+#######################Shared Kernel#######################
+
+Block size: 64x64
+Computing for desert_2400x1600...
+
+Setting up the problem...0.019169 s
+Allocating device variables...0.138236 s
+Copying data from host to device...0.000740 s
+Launching shared kernel...0.000003 s
+Copying data from device to host...0.002857 s
+Verifying results...[0, 0]: Serial: 330.250000  |  GPU: 0.000000
+Error: 330.250000
+TEST FAILED
+
+#######################Shared Kernel#######################
+
+Block size: 64x64
+Computing for image1(640x424)...
+
+Setting up the problem...0.001737 s
+Allocating device variables...0.138632 s
+Copying data from host to device...0.000114 s
+Launching shared kernel...0.000004 s
+Copying data from device to host...0.000531 s
+Verifying results...[0, 0]: Serial: 364.250000  |  GPU: 0.000000
+Error: 364.250000
+TEST FAILED
+
+#######################Shared Kernel#######################
+
+Block size: 64x64
+Computing for sky_640x426...
+
+Setting up the problem...0.001726 s
+Allocating device variables...0.137182 s
+Copying data from host to device...0.000111 s
+Launching shared kernel...0.000004 s
+Copying data from device to host...0.000562 s
+Verifying results...[0, 0]: Serial: 90.625000  |  GPU: 0.000000
+Error: 90.625000
+TEST FAILED
+
+#######################Shared Kernel#######################
+
+Block size: 64x64
+Computing for sky_1280x853...
+
+Setting up the problem...0.005374 s
+Allocating device variables...0.138161 s
+Copying data from host to device...0.000272 s
+Launching shared kernel...0.000004 s
+Copying data from device to host...0.001352 s
+Verifying results...[0, 0]: Serial: 119.500000  |  GPU: 0.000000
+Error: 119.500000
+TEST FAILED
+
+#######################Shared Kernel#######################
+
+Block size: 64x64
+Computing for sky_1920x1280...
+
+Setting up the problem...0.012493 s
+Allocating device variables...0.140408 s
+Copying data from host to device...0.000499 s
+Launching shared kernel...0.000004 s
+Copying data from device to host...0.001699 s
+Verifying results...[0, 0]: Serial: 130.125000  |  GPU: 0.000000
+Error: 130.125000
+TEST FAILED
+
+#######################Shared Kernel#######################
+
+Block size: 64x64
+Computing for test_32x32...
+
+Setting up the problem...0.000018 s
+Allocating device variables...0.138290 s
+Copying data from host to device...0.000028 s
+Launching shared kernel...0.000004 s
+Copying data from device to host...0.000015 s
+Verifying results...[0, 0]: Serial: -688.000000  |  GPU: 0.000000
+Error: -688.000000
+TEST FAILED
+
+#######################Shared Kernel#######################
+
+Block size: 64x64
+Computing for test_64x64...
+
+Setting up the problem...0.000031 s
+Allocating device variables...0.141971 s
+Copying data from host to device...0.000030 s
+Launching shared kernel...0.000005 s
+Copying data from device to host...0.000025 s
+Verifying results...[0, 0]: Serial: -884.000000  |  GPU: 0.000000
+Error: -884.000000
+TEST FAILED
+
+#######################Shared Kernel#######################
+
+Block size: 64x64
+Computing for test_128x128...
+
+Setting up the problem...0.000109 s
+Allocating device variables...0.142008 s
+Copying data from host to device...0.000036 s
+Launching shared kernel...0.000005 s
+Copying data from device to host...0.000050 s
+Verifying results...[0, 0]: Serial: -884.000000  |  GPU: 0.000000
+Error: -884.000000
+TEST FAILED
+
+#######################Shared Kernel#######################
+
+Block size: 64x64
+Computing for test_256x256...
+
+Setting up the problem...0.000410 s
+Allocating device variables...0.141026 s
+Copying data from host to device...0.000050 s
+Launching shared kernel...0.000003 s
+Copying data from device to host...0.000142 s
+Verifying results...[0, 0]: Serial: -884.000000  |  GPU: 0.000000
+Error: -884.000000
+TEST FAILED
+

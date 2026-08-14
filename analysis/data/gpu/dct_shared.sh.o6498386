@@ -1,0 +1,146 @@
+#######################Shared Kernel#######################
+
+Block size: 8x8
+Computing for beach_640x480...
+
+Setting up the problem...0.000886 s
+Allocating device variables...0.247205 s
+Copying data from host to device...0.000127 s
+Launching shared kernel...0.002061 s
+Copying data from device to host...0.000610 s
+Verifying results...TEST PASSED
+
+#######################Shared Kernel#######################
+
+Block size: 8x8
+Computing for desert_640x427...
+
+Setting up the problem...0.000829 s
+Allocating device variables...0.194385 s
+Copying data from host to device...0.000113 s
+Launching shared kernel...0.001820 s
+Copying data from device to host...0.000543 s
+Verifying results...TEST PASSED
+
+#######################Shared Kernel#######################
+
+Block size: 8x8
+Computing for desert_1920x1280...
+
+Setting up the problem...0.005054 s
+Allocating device variables...0.148712 s
+Copying data from host to device...0.000524 s
+Launching shared kernel...0.016417 s
+Copying data from device to host...0.001803 s
+Verifying results...TEST PASSED
+
+#######################Shared Kernel#######################
+
+Block size: 8x8
+Computing for desert_2400x1600...
+
+Setting up the problem...0.007412 s
+Allocating device variables...0.247649 s
+Copying data from host to device...0.000737 s
+Launching shared kernel...0.025588 s
+Copying data from device to host...0.002776 s
+Verifying results...TEST PASSED
+
+#######################Shared Kernel#######################
+
+Block size: 8x8
+Computing for image1(640x424)...
+
+Setting up the problem...0.000826 s
+Allocating device variables...0.271012 s
+Copying data from host to device...0.000115 s
+Launching shared kernel...0.001821 s
+Copying data from device to host...0.000545 s
+Verifying results...TEST PASSED
+
+#######################Shared Kernel#######################
+
+Block size: 8x8
+Computing for sky_640x426...
+
+Setting up the problem...0.000826 s
+Allocating device variables...0.228322 s
+Copying data from host to device...0.000110 s
+Launching shared kernel...0.001819 s
+Copying data from device to host...0.000533 s
+Verifying results...TEST PASSED
+
+#######################Shared Kernel#######################
+
+Block size: 8x8
+Computing for sky_1280x853...
+
+Setting up the problem...0.002114 s
+Allocating device variables...0.220578 s
+Copying data from host to device...0.000271 s
+Launching shared kernel...0.007250 s
+Copying data from device to host...0.001270 s
+Verifying results...TEST PASSED
+
+#######################Shared Kernel#######################
+
+Block size: 8x8
+Computing for sky_1920x1280...
+
+Setting up the problem...0.005105 s
+Allocating device variables...0.182613 s
+Copying data from host to device...0.000526 s
+Launching shared kernel...0.016417 s
+Copying data from device to host...0.001595 s
+Verifying results...[536, 1832]: Serial: -1002.119995  |  GPU: -1002.124939
+Error: 0.004944
+TEST FAILED
+
+#######################Shared Kernel#######################
+
+Block size: 8x8
+Computing for test_32x32...
+
+Setting up the problem...0.000008 s
+Allocating device variables...0.188402 s
+Copying data from host to device...0.000026 s
+Launching shared kernel...0.000089 s
+Copying data from device to host...0.000017 s
+Verifying results...TEST PASSED
+
+#######################Shared Kernel#######################
+
+Block size: 8x8
+Computing for test_64x64...
+
+Setting up the problem...0.000016 s
+Allocating device variables...0.223752 s
+Copying data from host to device...0.000026 s
+Launching shared kernel...0.000090 s
+Copying data from device to host...0.000026 s
+Verifying results...TEST PASSED
+
+#######################Shared Kernel#######################
+
+Block size: 8x8
+Computing for test_128x128...
+
+Setting up the problem...0.000056 s
+Allocating device variables...0.229123 s
+Copying data from host to device...0.000034 s
+Launching shared kernel...0.000127 s
+Copying data from device to host...0.000049 s
+Verifying results...TEST PASSED
+
+#######################Shared Kernel#######################
+
+Block size: 8x8
+Computing for test_256x256...
+
+Setting up the problem...0.000206 s
+Allocating device variables...0.230147 s
+Copying data from host to device...0.000049 s
+Launching shared kernel...0.000488 s
+Copying data from device to host...0.000144 s
+Verifying results...TEST PASSED
+

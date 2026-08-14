@@ -1,0 +1,158 @@
+#######################Coarsening Kernel (A)#######################
+
+Coarsening: 2
+Block size: 8x8
+Computing for beach_640x480...
+
+Setting up the problem...0.006559 s
+Allocating device variables...0.165719 s
+Copying data from host to device...0.000120 s
+Launching coarsening kernel...0.001497 s
+Copying data from device to host...0.000677 s
+Verifying results...TEST PASSED
+
+#######################Coarsening Kernel (A)#######################
+
+Coarsening: 2
+Block size: 8x8
+Computing for desert_640x427...
+
+Setting up the problem...0.006168 s
+Allocating device variables...0.136523 s
+Copying data from host to device...0.000116 s
+Launching coarsening kernel...0.001319 s
+Copying data from device to host...0.000600 s
+Verifying results...TEST PASSED
+
+#######################Coarsening Kernel (A)#######################
+
+Coarsening: 2
+Block size: 8x8
+Computing for desert_1920x1280...
+
+Setting up the problem...0.016794 s
+Allocating device variables...0.138348 s
+Copying data from host to device...0.000498 s
+Launching coarsening kernel...0.011176 s
+Copying data from device to host...0.001765 s
+Verifying results...TEST PASSED
+
+#######################Coarsening Kernel (A)#######################
+
+Coarsening: 2
+Block size: 8x8
+Computing for desert_2400x1600...
+
+Setting up the problem...0.019070 s
+Allocating device variables...0.136539 s
+Copying data from host to device...0.000737 s
+Launching coarsening kernel...0.017419 s
+Copying data from device to host...0.002812 s
+Verifying results...TEST PASSED
+
+#######################Coarsening Kernel (A)#######################
+
+Coarsening: 2
+Block size: 8x8
+Computing for image1(640x424)...
+
+Setting up the problem...0.001740 s
+Allocating device variables...0.135789 s
+Copying data from host to device...0.000115 s
+Launching coarsening kernel...0.001318 s
+Copying data from device to host...0.000561 s
+Verifying results...TEST PASSED
+
+#######################Coarsening Kernel (A)#######################
+
+Coarsening: 2
+Block size: 8x8
+Computing for sky_640x426...
+
+Setting up the problem...0.001731 s
+Allocating device variables...0.136411 s
+Copying data from host to device...0.000115 s
+Launching coarsening kernel...0.001318 s
+Copying data from device to host...0.000552 s
+Verifying results...TEST PASSED
+
+#######################Coarsening Kernel (A)#######################
+
+Coarsening: 2
+Block size: 8x8
+Computing for sky_1280x853...
+
+Setting up the problem...0.005385 s
+Allocating device variables...0.137085 s
+Copying data from host to device...0.000271 s
+Launching coarsening kernel...0.004935 s
+Copying data from device to host...0.001296 s
+Verifying results...TEST PASSED
+
+#######################Coarsening Kernel (A)#######################
+
+Coarsening: 2
+Block size: 8x8
+Computing for sky_1920x1280...
+
+Setting up the problem...0.012420 s
+Allocating device variables...0.138346 s
+Copying data from host to device...0.000497 s
+Launching coarsening kernel...0.011177 s
+Copying data from device to host...0.001602 s
+Verifying results...[536, 1832]: Serial: -1002.119995  |  GPU: -1002.124939
+Error: 0.004944
+TEST FAILED
+
+#######################Coarsening Kernel (A)#######################
+
+Coarsening: 2
+Block size: 8x8
+Computing for test_32x32...
+
+Setting up the problem...0.000018 s
+Allocating device variables...0.136698 s
+Copying data from host to device...0.000027 s
+Launching coarsening kernel...0.000219 s
+Copying data from device to host...0.000016 s
+Verifying results...TEST PASSED
+
+#######################Coarsening Kernel (A)#######################
+
+Coarsening: 2
+Block size: 8x8
+Computing for test_64x64...
+
+Setting up the problem...0.000031 s
+Allocating device variables...0.136413 s
+Copying data from host to device...0.000030 s
+Launching coarsening kernel...0.000218 s
+Copying data from device to host...0.000024 s
+Verifying results...TEST PASSED
+
+#######################Coarsening Kernel (A)#######################
+
+Coarsening: 2
+Block size: 8x8
+Computing for test_128x128...
+
+Setting up the problem...0.000108 s
+Allocating device variables...0.143545 s
+Copying data from host to device...0.000036 s
+Launching coarsening kernel...0.000219 s
+Copying data from device to host...0.000049 s
+Verifying results...TEST PASSED
+
+#######################Coarsening Kernel (A)#######################
+
+Coarsening: 2
+Block size: 8x8
+Computing for test_256x256...
+
+Setting up the problem...0.000401 s
+Allocating device variables...0.140559 s
+Copying data from host to device...0.000051 s
+Launching coarsening kernel...0.000335 s
+Copying data from device to host...0.000157 s
+Verifying results...TEST PASSED
+

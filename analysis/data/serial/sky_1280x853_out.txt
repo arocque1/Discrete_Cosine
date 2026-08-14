@@ -1,0 +1,3 @@
+Allocating device variables...0.000016 s
+Launching algorithm...3.415979 s
+Freeing memory...0.000045 s
